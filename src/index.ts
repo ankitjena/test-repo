@@ -1,3 +1,3 @@
-const message: string = "Hello, TypeScript!";
+import { createGreeting } from "./greeting.js";
 
-console.log(message);
+console.log(createGreeting());
