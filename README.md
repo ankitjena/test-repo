@@ -12,6 +12,7 @@ Minimal TypeScript project managed with pnpm.
 ```sh
 pnpm install
 pnpm dev
+pnpm test
 ```
 
 ## Scripts
@@ -19,4 +20,6 @@ pnpm dev
 - `pnpm dev` runs the TypeScript entry point directly.
 - `pnpm build` compiles the project to `dist/`.
 - `pnpm start` runs the compiled JavaScript.
-- `pnpm check` type-checks without emitting files.
+- `pnpm check` type-checks the source and tests without emitting files.
+- `pnpm test` runs the test suite once with Node's built-in test runner.
+- `pnpm test:watch` reruns relevant tests as files change.
